@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Halcory · App móvil</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="phone">
+  <div class="screen" id="screen">
+    <div class="notch"></div>
+    <div class="statusbar">
+      <span id="clock">9:41</span>
+      <span class="sb-r">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 13h3v6H2zM7 9h3v10H7zM12 5h3v14h-3zM17 2h3v17h-3z"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13a10 10 0 0 1 14 0M8.5 16.5a5 5 0 0 1 7 0M2 9.5a15 15 0 0 1 20 0"/></svg>
+        <svg viewBox="0 0 26 24" fill="none"><rect x="1" y="6" width="20" height="12" rx="3" stroke="currentColor" stroke-width="2"/><rect x="3" y="8" width="15" height="8" rx="1.5" fill="currentColor"/><path d="M23 10v4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+      </span>
+    </div>
+
+    <!-- App bar -->
+    <div class="appbar">
+      <img src="assets/logo.png" alt="Halcory">
+      <button class="ab-btn" data-go="cuenta" aria-label="Notificaciones"><i data-lucide="bell"></i></button>
+    </div>
+
+    <div class="view" id="view">
+
+      <!-- ============ INICIO ============ -->
+      <section class="scr active" data-scr="inicio">
+        <div class="pad">
+          <div class="greet">Hola, María 👋<span>Bienvenida de nuevo</span></div>
+
+          <div class="next" style="margin-top:18px">
+            <span class="tag">Próximo servicio</span>
+            <h3>Aseo para el hogar · 7.5 h</h3>
+            <div class="nrow">
+              <span><i data-lucide="calendar"></i> Vie 5 jun</span>
+              <span><i data-lucide="clock"></i> 7:30 a.m.</span>
+              <span><i data-lucide="user-check"></i> Asignada</span>
+            </div>
+            <div class="nbtns">
+              <button class="btn btn-light" data-go="agendar"><i data-lucide="pencil"></i> Modificar</button>
+              <a class="btn btn-wa" href="https://wa.me/573105438348" target="_blank" rel="noopener"><i data-lucide="message-circle"></i> Contactar</a>
+            </div>
+          </div>
+
+          <div class="quick">
+            <button class="qi" data-go="agendar"><span class="ic"><i data-lucide="calendar-plus"></i></span><span>Agendar</span></button>
+            <button class="qi" data-quote><span class="ic"><i data-lucide="calculator"></i></span><span>Cotizar</span></button>
+            <button class="qi" data-pay><span class="ic"><i data-lucide="credit-card"></i></span><span>Pagar</span></button>
+            <a class="qi" href="https://wa.me/573105438348" target="_blank" rel="noopener"><span class="ic"><i data-lucide="message-circle"></i></span><span>WhatsApp</span></a>
+          </div>
+
+          <div class="sec-t">Nuestros servicios <a data-go="servicios">Ver todos</a></div>
+        </div>
+        <div class="hscroll" id="homeSvc"></div>
+
+        <div class="pad">
+          <div class="sec-t">Plan más solicitado</div>
+          <div class="promo">
+            <span class="eyebrow">Aseo para el hogar · 7.5 h</span>
+            <h3>Tu casa al día</h3>
+            <div class="price">desde $133.000 <small>/ jornada</small></div>
+            <button class="btn btn-light" data-quote><i data-lucide="calculator"></i> Cotizar mi hogar</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SERVICIOS ============ -->
+      <section class="scr" data-scr="servicios">
+        <div class="pad">
+          <div class="scr-hero">
+            <span class="eyebrow">Portafolio</span>
+            <h1>Nuestros servicios</h1>
+            <p>Diez líneas de servicio con personal capacitado. Toca uno para cotizarlo.</p>
+          </div>
+          <div class="svc-list" id="svcList"></div>
+        </div>
+      </section>
+
+      <!-- ============ AGENDAR ============ -->
+      <section class="scr" data-scr="agendar">
+        <div class="pad">
+          <div class="scr-hero">
+            <span class="eyebrow">Reserva en línea</span>
+            <h1>Agenda tu servicio</h1>
+            <p>Elige el día y la hora. Confirmamos por WhatsApp en segundos.</p>
+          </div>
+          <div class="cal-card">
+            <div class="cal-h">
+              <b id="calLabel">Junio 2026</b>
+              <div class="nav"><button id="calPrev" aria-label="Anterior"><i data-lucide="chevron-left"></i></button><button id="calNext" aria-label="Siguiente"><i data-lucide="chevron-right"></i></button></div>
+            </div>
+            <div class="cal-grid" id="calGrid"></div>
+            <div class="slots" id="slots"></div>
+            <div id="calConfirm"></div>
+          </div>
+          <button class="btn btn-primary btn-block btn-lg" id="bookBtn" style="margin-top:16px" disabled><i data-lucide="message-circle"></i> Elige día y hora</button>
+        </div>
+      </section>
+
+      <!-- ============ CUENTA ============ -->
+      <section class="scr" data-scr="cuenta">
+        <div class="pad">
+          <div class="scr-hero"><span class="eyebrow">Mi cuenta</span><h1>María Gómez</h1></div>
+          <div class="profile">
+            <div class="av">MG</div>
+            <div><b>María Gómez</b><span>Cliente desde 2025 · El Poblado</span></div>
+          </div>
+          <div class="acct-grid">
+            <div class="acct-stat"><div class="n">12</div><div class="l">Servicios realizados</div></div>
+            <div class="acct-stat"><div class="n">$150k</div><div class="l">Próximo pago</div></div>
+          </div>
+
+          <div class="sec-t">Historial</div>
+          <div>
+            <div class="hist-row"><span class="hic"><i data-lucide="home"></i></span><div><b>Aseo hogar 7.5 h</b><span>22 may 2026</span></div><span class="badge-ok">Pagado</span></div>
+            <div class="hist-row"><span class="hic"><i data-lucide="home"></i></span><div><b>Aseo hogar 7.5 h</b><span>8 may 2026</span></div><span class="badge-ok">Pagado</span></div>
+            <div class="hist-row"><span class="hic"><i data-lucide="sparkles"></i></span><div><b>Limpieza profunda</b><span>24 abr 2026</span></div><span class="badge-ok">Pagado</span></div>
+          </div>
+
+          <div class="sec-t">Próximo pago</div>
+          <div class="pm-row" style="background:var(--espresso)">
+            <span class="hic" style="background:rgba(246,181,60,.15)"><i data-lucide="clock"></i></span>
+            <div><b style="color:#fff">Aseo hogar · 5 jun</b><span style="color:#C8BBA4">Vence pronto</span></div>
+            <button class="btn btn-primary" style="margin-left:auto;padding:11px 16px" data-pay>Pagar</button>
+          </div>
+
+          <div class="sec-t">Métodos de pago</div>
+          <div class="pm-row"><span class="hic"><i data-lucide="credit-card"></i></span><div><b>Visa ···· 4821</b><span>Vence 09/27</span></div></div>
+          <div class="pm-row"><span class="hic"><i data-lucide="smartphone"></i></span><div><b>Nequi</b><span>310 ··· 8348</span></div></div>
+          <button class="btn btn-ghost btn-block" data-pay style="margin-top:4px"><i data-lucide="plus"></i> Agregar método</button>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- WhatsApp flotante -->
+    <a class="wa-fab" href="https://wa.me/573105438348" target="_blank" rel="noopener" aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
+
+    <!-- Tab bar -->
+    <nav class="tabbar">
+      <button class="tab active" data-go="inicio"><i data-lucide="home"></i><span>Inicio</span></button>
+      <button class="tab" data-go="servicios"><i data-lucide="layout-grid"></i><span>Servicios</span></button>
+      <button class="tab tab-fab" data-quote><span class="fb"><i data-lucide="calculator"></i></span><span>Cotizar</span></button>
+      <button class="tab" data-go="agendar"><i data-lucide="calendar"></i><span>Agendar</span></button>
+      <button class="tab" data-go="cuenta"><i data-lucide="user"></i><span>Cuenta</span></button>
+    </nav>
+
+    <!-- Sheet cotizar -->
+    <div class="sheet-scrim" id="scrim"></div>
+    <div class="sheet" id="sheet">
+      <div class="grip"></div>
+      <div id="sheetBody"></div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast"><i data-lucide="check-circle-2"></i> <span id="toastMsg">Listo</span></div>
+  </div>
+</div>
+<div class="hint">Prototipo de la app Halcory · toca para navegar</div>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

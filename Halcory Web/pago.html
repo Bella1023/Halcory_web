@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pagar mi servicio | Halcory</title><meta name="description" content="Realiza el pago de tu servicio Halcory de forma segura con PSE, tarjeta o Nequi."><meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://www.halcory.com/pago.html"><meta name="theme-color" content="#EC7A2C">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Hanken+Grotesk:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,18..72,400;1,18..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head><body><div class="topbar"><div class="container">
+  <div class="tb-left"><a href="#"><i data-lucide="map-pin"></i> Calle 40 #105-181, Medellín</a><a href="#"><i data-lucide="clock"></i> Lun–Sáb · Horarios flexibles</a></div>
+  <div class="tb-right"><a href="tel:3105438348"><i data-lucide="phone"></i> 310 543 8348</a><a href="mailto:halcoryservicios@gmail.com"><i data-lucide="mail"></i> halcoryservicios@gmail.com</a></div>
+</div></div><header class="nav" id="nav"><div class="container nav-inner">
+  <a href="index.html" class="brand"><img src="assets/logo.png" alt="Halcory Servicios Especializados" width="150" height="38"></a>
+  <nav class="nav-links"><a href="index.html#servicios">Servicios</a><a href="index.html#planes">Planes</a><a href="nosotros.html">Nosotros</a><a href="consejos.html">Consejos</a><a href="agendar.html">Agendar</a></nav>
+  <div class="nav-cta"><a class="btn btn-ghost btn-quote-desktop" href="portal.html"><i data-lucide="user"></i> Mi cuenta</a><button class="btn btn-primary btn-quote-desktop" data-open-quote><i data-lucide="calculator"></i> Cotizar</button>
+  <button class="nav-toggle" id="navToggle" aria-label="Abrir menú"><i data-lucide="menu"></i></button></div>
+</div></header>
+<div class="scrim" id="scrim"></div>
+<aside class="mobile-menu" id="mobileMenu">
+  <div class="mm-head"><img src="assets/logo.png" alt="Halcory" width="135" height="34"><button class="mm-close" id="mmClose" aria-label="Cerrar"><i data-lucide="x"></i></button></div>
+  <nav><a href="index.html#servicios">Servicios</a><a href="index.html#planes">Planes y precios</a><a href="nosotros.html">Nosotros</a><a href="consejos.html">Consejos</a><a href="agendar.html">Agendar</a><a href="portal.html">Mi cuenta</a></nav>
+  <div class="mm-foot"><button class="btn btn-primary btn-block" data-open-quote><i data-lucide="calculator"></i> Pedir cotización</button><a class="btn btn-wa btn-block" href="https://wa.me/573105438348" target="_blank" rel="noopener"><i data-lucide="message-circle"></i> WhatsApp</a></div>
+</aside>
+<nav class="breadcrumb"><div class="container"><a href="index.html">Inicio</a><span class="sep">›</span><a href="portal.html">Mi cuenta</a><span class="sep">›</span><span class="cur">Pago</span></div></nav>
+<section class="section section--tight" id="payArea"><div class="container">
+  <div class="sec-head reveal"><span class="eyebrow">Pago seguro</span><h2 class="h2">Finaliza tu pago</h2><p class="lead">Elige tu medio de pago preferido. Tus datos viajan cifrados.</p></div>
+  <div class="checkout-grid">
+    <div>
+      <div class="co-card">
+        <h3>Medio de pago</h3>
+        <div class="co-methods" id="coMethods">
+          <div class="co-method sel" data-m="pse">
+            <div class="cm-head"><span class="cm-radio"></span><span class="cm-ic"><i data-lucide="building-2"></i></span><div><b>PSE · Débito bancario</b><div class="cm-sub">Paga desde tu cuenta de ahorros o corriente</div></div></div>
+            <div class="co-fields">
+              <div class="field"><label>Banco</label><select><option>Bancolombia</option><option>Davivienda</option><option>BBVA</option><option>Banco de Bogotá</option><option>Nequi</option><option>Otro</option></select></div>
+              <div class="field"><label>Tipo de persona</label><select><option>Natural</option><option>Jurídica</option></select></div>
+            </div>
+          </div>
+          <div class="co-method" data-m="card">
+            <div class="cm-head"><span class="cm-radio"></span><span class="cm-ic"><i data-lucide="credit-card"></i></span><div><b>Tarjeta de crédito o débito</b><div class="cm-sub">Visa, Mastercard, Amex</div></div></div>
+            <div class="co-fields">
+              <div class="field"><label>Número de tarjeta</label><input type="text" inputmode="numeric" placeholder="1234 5678 9012 3456" maxlength="19"></div>
+              <div class="row2" style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+                <div class="field"><label>Vence</label><input type="text" placeholder="MM/AA" maxlength="5"></div>
+                <div class="field"><label>CVV</label><input type="text" inputmode="numeric" placeholder="123" maxlength="4"></div>
+              </div>
+              <div class="field"><label>Nombre en la tarjeta</label><input type="text" placeholder="Como aparece en la tarjeta"></div>
+            </div>
+          </div>
+          <div class="co-method" data-m="nequi">
+            <div class="cm-head"><span class="cm-radio"></span><span class="cm-ic"><i data-lucide="smartphone"></i></span><div><b>Nequi</b><div class="cm-sub">Recibe la notificación de pago en tu app</div></div></div>
+            <div class="co-fields">
+              <div class="field"><label>Número Nequi</label><input type="tel" placeholder="300 000 0000"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="co-card co-summary">
+      <h3>Resumen</h3>
+      <div class="co-line"><span>Aseo para el hogar · 7 h</span><span>$150.000</span></div>
+      <div class="co-line"><span>Fecha</span><span>Vie 5 jun, 7:30 a.m.</span></div>
+      <div class="co-line"><span>IVA</span><span>Incluido</span></div>
+      <div class="co-line total"><span>Total</span><span>$150.000</span></div>
+      <button class="btn btn-primary btn-block btn-lg" id="payBtn" style="margin-top:18px"><i data-lucide="lock"></i> Pagar $150.000</button>
+      <div class="secure-note"><i data-lucide="shield-check"></i> Pago cifrado y protegido</div>
+      <div class="pay-logos"><span class="pl">PSE</span><span class="pl">VISA</span><span class="pl">Mastercard</span><span class="pl">Nequi</span></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- éxito -->
+<section class="section" id="paySuccess" style="display:none"><div class="container">
+  <div class="thanks">
+    <div>
+      <div class="tk-icon"><i data-lucide="check"></i></div>
+      <h1>¡Pago confirmado!</h1>
+      <p>Recibimos tu pago de <strong>$150.000</strong>. Te enviamos el comprobante por correo y confirmamos tu servicio del <strong>viernes 5 de junio a las 7:30 a.m.</strong></p>
+      <div class="tk-cta">
+        <a class="btn btn-primary btn-lg" href="portal.html"><i data-lucide="layout-dashboard"></i> Ir a mi cuenta</a>
+        <a class="btn btn-wa btn-lg" href="https://wa.me/573105438348" target="_blank" rel="noopener"><i data-lucide="message-circle"></i> WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+<footer class="ft"><div class="container">
+  <div class="ft-top">
+    <div><img class="flogo" src="assets/logo.png" alt="Halcory Servicios Especializados" width="160" height="40" loading="lazy" decoding="async"><p class="about">Aseo, desinfección y mantenimiento integral para el sector privado y público.</p></div>
+    <div><h4>Servicios</h4><ul><li><a href="servicios/limpieza-para-el-hogar.html">Aseo para el hogar</a></li><li><a href="servicios/empresas-y-oficinas.html">Empresas y oficinas</a></li><li><a href="servicios/limpieza-y-desinfeccion.html">Limpieza y desinfección</a></li></ul></div>
+    <div><h4>Empresa</h4><ul><li><a href="nosotros.html">Nosotros</a></li><li><a href="consejos.html">Consejos</a></li><li><a href="agendar.html">Agendar servicio</a></li><li><a href="portal.html">Mi cuenta</a></li><li><a href="privacidad.html">Tratamiento de datos</a></li><li><a href="terminos.html">Términos y condiciones</a></li></ul></div>
+    <div><h4>Contacto</h4><ul class="ft-contact"><li><i data-lucide="map-pin"></i> Calle 40 #105-181, Medellín</li><li><i data-lucide="phone"></i> 310 543 8348 · 315 721 5021</li><li><i data-lucide="mail"></i> halcoryservicios@gmail.com</li></ul></div>
+  </div>
+  <div class="ft-bot"><span>© 2026 Halcory Servicios Especializados S.A.S · NIT 901452483-1</span><span>Aplican términos y condiciones.</span></div>
+</div></footer><a class="wa-float" href="https://wa.me/573105438348" target="_blank" rel="noopener" aria-label="WhatsApp"><span class="wa-ic"><span class="wa-pulse"></span><i data-lucide="message-circle"></i></span><span class="wa-txt">¿Hablamos?</span></a>
+<div class="modal-scrim" id="quoteModal"><div class="modal" role="dialog" aria-modal="true">
+  <div class="modal-head"><div><h3 id="qmTitle">Pedir cotización</h3><p id="qmSub">Cuéntanos qué necesitas. Te respondemos en menos de 24 horas.</p></div><button class="modal-x" data-close-quote aria-label="Cerrar"><i data-lucide="x"></i></button></div>
+  <div class="modal-body"><div class="steps-dots"><span class="on"></span><span></span><span></span></div><form id="quoteForm"></form></div>
+</div></div>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script src="app.js"></script>
+<script>
+(function(){
+  document.querySelectorAll('.co-method').forEach(m=>{
+    m.querySelector('.cm-head').onclick=()=>{ document.querySelectorAll('.co-method').forEach(x=>x.classList.remove('sel')); m.classList.add('sel'); };
+  });
+  const btn=document.getElementById('payBtn');
+  btn.onclick=()=>{
+    btn.innerHTML='<i data-lucide="loader"></i> Procesando…'; btn.disabled=true; if(window.lucide) lucide.createIcons();
+    setTimeout(()=>{
+      document.getElementById('payArea').style.display='none';
+      document.getElementById('paySuccess').style.display='block';
+      if(window.lucide) lucide.createIcons();
+      window.scrollTo({top:0,behavior:'smooth'});
+    }, 1400);
+  };
+})();
+</script>
+</body></html>

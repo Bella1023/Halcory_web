@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Halcory · Reel Recorrido (9:16)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>html,body{margin:0;height:100%;background:#0a0a0a;overflow:hidden}#root{position:fixed;inset:0}</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="animations.jsx"></script>
+<script type="text/babel" src="scenes.jsx"></script>
+<script type="text/babel" src="scenes-v.jsx"></script>
+<script type="text/babel">
+const { Stage } = window;
+const { BrandIntro, Outro, PhoneShowcase, PromoV } = window;
+const APP = "../Halcory%20App/index.html";
+function Reel(){
+  return (
+    <Stage width={1080} height={1920} duration={24} background="#271D12" persistKey="halcory-reel-recorrido">
+      <BrandIntro start={0} end={3}/>
+      <PhoneShowcase src={APP+"#inicio"}    start={3}    end={8}    eyebrow="Bienvenido" title={"Tu hogar, en\nbuenas manos"}/>
+      <PhoneShowcase src={APP+"#servicios"} start={8}    end={12.5} eyebrow="Portafolio" title={"10 servicios,\nun solo aliado"}/>
+      <PhoneShowcase src={APP+"#agendar"}   start={12.5} end={16.5} eyebrow="Agenda en línea" title={"Reserva en\nsegundos"}/>
+      <PromoV start={16.5} end={21}/>
+      <Outro start={21} end={24}/>
+    </Stage>
+  );
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<Reel/>);
+</script>
+</body>
+</html>
